@@ -1,0 +1,11 @@
+# Cara menjalankan skrip ETL Pipeline
+python main.py
+
+# Cara menjalankan unit test
+python -m pytest tests/
+
+# Cara menjalankan test coverage
+python -m pytest --cov=utils tests/
+
+# Link URL Google Sheets
+https://docs.google.com/spreadsheets/d/1bI_lCS8M71rPWRzlCgHTvBXUdp3Eot6p0SJD89vv-44/edit?gid=0#gid=0

@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "my-project-proses-data",
+  "private_key_id": "35ca3114965c92224d0ec697776fcd5ecde44d7d",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCkOzRJToVQKNoU\nFq4NovVNhttxhqh2gssMsyRbRh4i8BBvMuIJ75IGWqkFBFxLRROk4IXjbyKogfvi\nicv69ZAXejVpMNGHThqACbB6rbEZsCeX9TFScEZ5/0of+gP8O0zL5w9PVk8xxp3J\nPfG3wRu+wNtjB8UWeNxtrlpRZV7vrr5TTCXIrVmCq9WgAGeW5qjiCX7HePe8z8CN\nMh7J0YnAHMX9zVbW/O4FnMn5G6gVDBj6G48D5f+nJI8NZ99qAjqtaPhTvCaIAww1\nSl1Q6HLulx+xUYgR0vbaPY1gItQimSd3YEMw3mAGvX+4DBj5QtliUds8v5khvO9J\nfnO3MIx9AgMBAAECggEAJfGNx4AOOfJuTCTfSsRDI4nMSoLfih321rTO6g2dqdnI\nGkDpy3zfwnsQwNl8j2Fiw/2hwWWsXr1FWlYW3CD/DQWNsIN4bWfkpH9YmEdn+vTh\nePDL1+2bwtTyJcgoQo7a0+NK/LwGqQvn6ZZXseo6REyfg1ZIuUPsPaUCNfsTP5HD\ncM24uBa5ZSrTTrc8ZfczTslphalHcbi8owVY7nclkqH9B0UGvyAS6gMiAoVs+O6X\n819K3krLQX4yVT95gk0rFdAAe/3+Wqhd5GdYCXLGHsEtnkZWxLRY1wh4ASU4SGgM\nUM+8g4QiKr5f+luMb1peCFczxsepBXdszCVVtp/3GwKBgQDa8fPUIQMeXynrIkXM\nIA9ugwfPz6M087A7JoJMIaUmhhnAysoig6vWZbhKykkeoncvPq21acJU5qfSyl8v\n3AoQE0FZdoQn4blw/+VrH6VpkWdzqT6JDrEq0ssfA99zOEeXV4EV81cfKBZM+h2j\nmDJb4ECP0cUQYBYNEIJvKVvHBwKBgQDABrYaSYKGV/mlAqkuuOmM/yf0wnq0m+S0\nE9VdtpGK5yyO+tzkeGWxaSnKXdNQkwIvoqxCP2VRFprQ8t8uyOv2Gw/i5hHsIAyc\n4LgdDBPl8WgIwn5SeUkudvYlU/MUQ7Wu+4MT7RCJXIA/sFrE9oB36q9olUO6jezf\n+y+9PYCLWwKBgQC/Topu4CmJcD2AZwH1yk2xkmxQ+Gzy57sk9BEF1KApeSMnggn8\n/nA3dcoCD560VeEuNuYxjadv59rcJFfnyaxBP5HqSdRPxLv0MKSVZaFzDMoIFem+\neEf10xoIj6m/U326j4sLUwTdBHn36NPdDi9yeA/xmqlGFa8u2y4dU1YOIQKBgB2i\na4QPCCe3d/1xNa7SNqjdz8rEIK+yx07LKMh3nmpzVrsSF/jiY79HXX2vkScEKPg1\nAKSQqBAljurkMHFF7LRkZMU9gFKSd5/WRlOlQ4TfBpEjgt8zfInBLieAlyjvciB5\nDDeNBFpOfjRWAQwYhqb6/usC7hriQEYou6tWzHm1AoGBAMCnbHoJuv6/4Z0dQVlM\nOoqR/6DVz0HDrwXOUiDPpoCWjkY05kXFPYruryLL+GsAXkqljKmbqqxMkdrDzlo9\nGCXcHZtrHX18IteVnIqOcMaMUIrGZdn6VyjTHs8lFb5p3Q1Eat6+7bHtdoy4R7NW\n7Zy0hpxTwmaD3pdp19z7aSbY\n-----END PRIVATE KEY-----\n",
+  "client_email": "prosesdatariadin@my-project-proses-data.iam.gserviceaccount.com",
+  "client_id": "111820206010880656586",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/prosesdatariadin%40my-project-proses-data.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
